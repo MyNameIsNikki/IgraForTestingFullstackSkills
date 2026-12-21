@@ -1,0 +1,31 @@
+{
+  "name": "larek-to-chain",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "От ларька до торговой сети – браузерная игра-симулятор магазина с учётом, автоматизацией и адаптивной моделью спроса",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "shots": "npm run build && node scripts/screenshots.mjs"
+  },
+  "dependencies": {
+    "@fontsource/golos-text": "^5.3.1",
+    "@fontsource/oswald": "^5.3.1",
+    "@fontsource/russo-one": "^5.3.1",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.4.1",
+    "playwright-core": "^1.52.0",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vitest": "^3.1.3"
+  }
+}

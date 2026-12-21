@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#d8352a"/>
+  <rect x="36" y="36" width="440" height="440" fill="none" stroke="#15160f" stroke-width="14"/>
+  <rect x="96" y="322" width="320" height="112" fill="#f7f5ec" stroke="#15160f" stroke-width="14"/>
+  <rect x="150" y="352" width="92" height="82" fill="#1e4fa3" stroke="#15160f" stroke-width="12"/>
+  <rect x="272" y="352" width="104" height="44" fill="#f0b93a" stroke="#15160f" stroke-width="12"/>
+  <path d="M84 250 L128 130 H384 L428 250 Z" fill="#f7f5ec" stroke="#15160f" stroke-width="14" stroke-linejoin="round"/>
+  <path d="M128 130 L112 250 H172 L178 130 Z" fill="#d8352a" stroke="#15160f" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M232 130 L228 250 H284 L286 130 Z" fill="#d8352a" stroke="#15160f" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M334 130 L344 250 H400 L384 130 Z" fill="#d8352a" stroke="#15160f" stroke-width="10" stroke-linejoin="round"/>
+  <rect x="84" y="250" width="344" height="74" fill="#f7f5ec" stroke="#15160f" stroke-width="14"/>
+  <text x="256" y="302" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="48" fill="#15160f" letter-spacing="4">ЛАРЁК</text>
+</svg>
